@@ -6,13 +6,13 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:respawn_anchor",
-                    "functions": [
+                    "modifier": [
                         {
-                            "function": "minecraft:set_count",
+                            "type": "minecraft:set_count",
                             "count": 2
                         },
                         {
-                            "function": "set_components",
+                            "type": "set_components",
                             "components": {
                                 "enchantment_glint_override": true,
                                 "custom_data": {
@@ -24,7 +24,7 @@
                             }
                         },
                         {
-                            "function": "minecraft:set_name",
+                            "type": "minecraft:set_name",
                             "name": {
                                 "text": "Portal Tile",
                                 "color": "blue",

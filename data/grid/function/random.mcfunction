@@ -17,6 +17,6 @@ execute if score $players CmdData matches 8.. run function powerup:spawn
 execute if score $players CmdData matches 10.. run function powerup:spawn
 execute as @a at @s run playsound minecraft:entity.experience_orb.pickup master @s ~ ~ ~ 1 0
 execute as @e[type=marker,tag=selected,limit=1] at @s run worldborder center ~ ~
-execute as @e[type=block_display,tag=tnt] run data merge entity @s {block_state:{Name:"tnt"}}
+execute as @e[type=block_display,tag=tnt] run data merge entity @s {block_state:{id:"tnt"}}
 execute as @a[tag=respawned] at @s facing entity @e[type=marker,tag=selected,limit=1] eyes run tp @s ~ ~ ~ ~ ~
 tag @a[tag=respawned] remove respawned

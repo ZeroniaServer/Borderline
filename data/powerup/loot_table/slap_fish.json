@@ -6,15 +6,15 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:copper_spear",
-                    "functions": [
+                    "modifier": [
                         {
-                            "function": "minecraft:set_enchantments",
+                            "type": "minecraft:set_enchantments",
                             "enchantments": {
                                 "minecraft:knockback": 5
                             }
                         },
                         {
-                            "function": "minecraft:set_name",
+                            "type": "minecraft:set_name",
                             "entity": "this",
                             "name": {
                                 "text": "Slap Fish",
@@ -24,7 +24,7 @@
                             }
                         },
                         {
-                            "function": "minecraft:set_components",
+                            "type": "minecraft:set_components",
                             "components": {
                                 "custom_data": {
                                     "weak": false

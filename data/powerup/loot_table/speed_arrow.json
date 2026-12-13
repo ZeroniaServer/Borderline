@@ -6,9 +6,9 @@
                 {
                     "type": "minecraft:item",
                     "name": "minecraft:tipped_arrow",
-                    "functions": [
+                    "modifier": [
                         {
-                            "function": "set_components",
+                            "type": "set_components",
                             "components": {
                                 "potion_contents": {
                                     "custom_color": 3402751,
@@ -30,7 +30,7 @@
                             }
                         },
                         {
-                            "function": "minecraft:set_name",
+                            "type": "minecraft:set_name",
                             "name": {
                                 "text": "Speed Arrow",
                                 "color": "#37d7e9",
