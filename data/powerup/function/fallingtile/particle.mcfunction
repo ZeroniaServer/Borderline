@@ -1,0 +1,1 @@
+$particle block_crumble{block_state:$(blockstate)} ~ ~0.5 ~ 0.5 0.5 0.5 1 20 normal @a

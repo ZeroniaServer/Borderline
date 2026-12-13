@@ -3,6 +3,8 @@
 execute if score $state CmdData matches 0 run scoreboard players add $powertime Timer 1
 execute if score $state CmdData matches 0 if score $powertime Timer >= $maxptime Timer run function powerup:spawn
 execute if score $state CmdData matches 0 if score $powertime Timer >= $maxptime Timer run scoreboard players remove $maxptime Timer 7
+# Enforce minimum powerup time
+execute unless score $maxptime Timer >= $minptime Timer run scoreboard players set $maxptime Timer 20
 execute if score $state CmdData matches 0 if score $powertime Timer >= $maxptime Timer run scoreboard players reset $powertime Timer
 
 #> Exploding Tile
@@ -23,6 +25,10 @@ execute as @e[type=item,predicate=custom:onground] if items entity @s contents s
 execute as @e[type=marker,tag=falling,tag=!fallen,tag=!vanished] at @s positioned ~-2.8 ~ ~-2.8 if entity @a[team=Player,gamemode=!spectator,dx=5.6,dy=2,dz=5.6] at @s run function powerup:fallingtile/fall
 execute as @e[type=marker,tag=falling,tag=!fallen,tag=!vanished] at @s positioned ~-2.8 ~ ~-2.8 if entity @e[type=zoglin,dx=5.6,dy=2,dz=5.6] at @s run function powerup:fallingtile/fall
 execute as @e[type=marker,tag=falling,tag=!fallen,tag=!vanished] at @s positioned ~-2.8 ~ ~-2.8 if entity @e[type=arrow,dx=5.6,dy=2,dz=5.6] at @s run function powerup:fallingtile/fall
+
+# Handle leftover falling blocks
+scoreboard players add @e[type=falling_block,predicate=!custom:falling] CmdData 1
+execute as @e[type=falling_block,predicate=!custom:falling,scores={CmdData=10..}] at @s run function powerup:fallingtile/kill
 
 #> Lifting Tile
 execute as @a if items entity @s weapon.mainhand piston run tag @s add PressDrop

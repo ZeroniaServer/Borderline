@@ -6,19 +6,19 @@ execute as @e[type=marker,tag=current,tag=portal] at @s run function powerup:por
 
 execute as @e[type=marker,tag=current] at @s positioned ~-2 ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~-1 ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
-execute as @e[type=marker,tag=current] at @s positioned ~0 ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
+execute as @e[type=marker,tag=current] at @s positioned ~ ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~1 ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~2 ~ ~-2 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 
 execute as @e[type=marker,tag=current] at @s positioned ~-2 ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~-1 ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
-execute as @e[type=marker,tag=current] at @s positioned ~0 ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
+execute as @e[type=marker,tag=current] at @s positioned ~ ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~1 ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~2 ~ ~-1 run summon marker ~ ~ ~ {Tags:["icecheck"]}
 
 execute as @e[type=marker,tag=current] at @s positioned ~-2 ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~-1 ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
-execute as @e[type=marker,tag=current,tag=!portal] at @s positioned ~ ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
+execute as @e[type=marker,tag=current] at @s positioned ~ ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~1 ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
 execute as @e[type=marker,tag=current] at @s positioned ~2 ~ ~ run summon marker ~ ~ ~ {Tags:["icecheck"]}
 

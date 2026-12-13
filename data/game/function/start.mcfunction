@@ -49,7 +49,9 @@ scoreboard players set $TotalRounds Rounds 0
 
 #> Grid/timer setup
 scoreboard players set $maxtime Timer 200
+scoreboard players set $mintime Timer 50
 scoreboard players set $maxptime Timer 320
+scoreboard players set $minptime Timer 20
 tag @e[type=marker,tag=square,sort=random,limit=1,tag=!selected] add selected
 tag @e[type=marker,tag=center] add old
 function grid:random
