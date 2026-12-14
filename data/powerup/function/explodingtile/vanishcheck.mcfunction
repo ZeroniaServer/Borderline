@@ -1,0 +1,1 @@
+execute as @e[type=marker,tag=exploding,tag=vanished] at @s as @n[type=block_display,tag=tnt,distance=..1] run data merge entity @s {block_state:{id:"air"}}

@@ -5,3 +5,4 @@ execute as @e[type=marker,tag=exploding,limit=1,sort=nearest,scores={blast=1..},
 execute as @e[type=marker,tag=exploding,limit=1,sort=nearest,scores={blast=1..},distance=..5] at @s run playsound minecraft:entity.creeper.primed master @a ~ ~ ~ 0.5 2
 function powerup:deduct
 execute if entity @s[scores={CmdData=1..}] at @s run function powerup:explodingtile/place
+schedule function powerup:explodingtile/vanishcheck 2t
