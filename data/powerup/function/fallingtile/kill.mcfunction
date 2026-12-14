@@ -1,5 +1,5 @@
 execute at @s[tag=anchor] run playsound block.stone.break block @a ~ ~ ~ 1 1
-execute at @s[tag=ice] run playsound block.ice.break block @a ~ ~ ~ 1 1
+execute at @s[tag=ice] run playsound block.brittle_ice.break block @a ~ ~ ~ 1 1
 execute at @s[tag=!anchor,tag=!ice] run playsound block.sand.break block @a ~ ~ ~ 1 1
 
 data remove storage borderline:main particle
