@@ -2,3 +2,4 @@ item modify entity @s armor.feet [{type:"minecraft:set_components",components:{"
 item modify entity @s armor.legs [{type:"minecraft:set_components",components:{"minecraft:equippable":{asset_id:"leather",slot:"legs"}}},{type:"minecraft:set_custom_data",tag:{invisible:false}}]
 item modify entity @s armor.chest [{type:"minecraft:set_components",components:{"minecraft:equippable":{asset_id:"leather",slot:"chest"}}},{type:"minecraft:set_custom_data",tag:{invisible:false}}]
 item modify entity @s armor.head [{type:"minecraft:set_components",components:{"minecraft:equippable":{asset_id:"leather",slot:"head"}}},{type:"minecraft:set_custom_data",tag:{invisible:false}}]
+effect give @s glowing infinite 0 true
