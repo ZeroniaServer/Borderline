@@ -2,6 +2,7 @@
 #> Reset grid
 schedule clear grid:random
 schedule clear grid:vanish
+kill @e[type=marker,tag=icecheck]
 tag @e[type=marker,tag=square] remove selected
 execute as @e[type=marker,tag=square,tag=lifted] at @s run fill ~-2 ~-1 ~-2 ~2 ~ ~2 air strict
 execute as @e[type=marker,tag=square] at @s run tp @s ~ 3 ~
@@ -22,7 +23,6 @@ kill @e[type=block_display,tag=tnt]
 kill @e[type=arrow]
 kill @e[type=ender_pearl]
 kill @e[type=marker,tag=pearltracker]
-kill @e[type=marker,tag=icecheck]
 execute as @e[type=zoglin] run function custom:kill
 kill @e[type=falling_block]
 kill @e[type=item]
